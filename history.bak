@@ -1,0 +1,111 @@
+: 1768610831:0;
+: 1768610975:0;cd Documents
+: 1768611216:0;cd ~
+: 1768611238:0;cat .p10k.zsh
+: 1768620630:0;mkdir -p ~/dotfiles
+: 1768620634:0;cd dotfiles
+: 1768620681:0;cp ~/Documents/* .
+: 1768620687:0;rm files.zip
+: 1768620702:0;nano custom_zsh_examples.sh
+: 1768620728:0;nano install_zsh_setup.py
+: 1768621025:0;cp ~/.zsh_config_backup/config.json .
+: 1768621027:0;cat config.json
+: 1768621210:0;cp sync_zsh_config.py ~
+: 1768621213:0;cd ..
+: 1768621227:0;python3 sync_zsh_config.py export\
+
+: 1768621247:0;ll .zsh_config_backup
+: 1768621260:0;cd .zsh_config_backup
+: 1768621400:0;ls -la ~ | grep -E "\.zsh|\.p10k"\
+
+: 1768621434:0;ls -la ~/.zsh_config_backup/\
+
+: 1768621446:0;cat ~/.zsh_config_backup/config.json\
+
+: 1768621664:0;ls -la ~/dotfiles/\
+
+: 1768621739:0;cd ..\
+
+: 1768621756:0;cp ~/.zsh_config_backup/config.json ~/dotfiles/\
+
+: 1768621767:0;ls ~/dotfiles
+: 1768621797:0;cp ~/.zsh_config_backup/*.bak ~/dotfiles/\
+
+: 1768621817:0;ll ~/.zsh_config_backup
+: 1768621863:0;cp ~/.zsh_config_backup/*.bak ~/dotfiles\
+
+: 1768622284:0;ll ~/dotfiles
+: 1768622322:0;ls -la ~/dotfiles
+: 1768622371:0;reload
+: 1768622406:0;nano ~/.zshrc
+: 1768622440:0;cd ~/dotfiles
+: 1768622449:0;ls -la
+: 1768622468:0;l
+: 1768622473:0;la
+: 1768622489:0;ll
+: 1768622498:0;ls
+: 1768622511:0;l dotfiles
+: 1768622516:0;ls dotfiles
+: 1768622536:0;exit
+: 1768622547:0;ll
+: 1768622617:0;rm ~/.zshrc
+: 1768622647:0;cp ~/dotfiles/zshrc.bak ~/.zshrc
+: 1768622660:0;source ~/.zsh
+: 1768622664:0;source ~/.zshrc
+: 1768622668:0;ll
+: 1768622670:0;ls
+: 1768622672:0;ll
+: 1768622688:0;reload
+: 1768622692:0;ll
+: 1768622751:0;type ll
+: 1768622801:0;nano
+: 1768622805:0;ls
+: 1768622810:0;type ls
+: 1768622816:0;la
+: 1768622822:0;type la
+: 1768622827:0;type ll
+: 1768622830:0;ll
+: 1768623010:0;nano ~/.zshrc
+: 1768623071:0;reload
+: 1768623076:0;ll
+: 1768623079:0;la
+: 1768623082:0;ll
+: 1768623091:0;la
+: 1768623093:0;l
+: 1768623169:0;nano ~/.zshrc
+: 1768623213:0;reload
+: 1768623218:0;ll
+: 1768623221:0;la
+: 1768623235:0;l
+: 1768623253:0;ll
+: 1768623261:0;la
+: 1768623298:0;nano ~/.zshrc
+: 1768623340:0;reload
+: 1768623345:0;ll
+: 1768623347:0;la
+: 1768623349:0;ll
+: 1768623350:0;l
+: 1768623353:0;ll
+: 1768623354:0;la
+: 1768623363:0;nano ~/.zshrc
+: 1768623586:0;reload
+: 1768623591:0;l
+: 1768623592:0;ll
+: 1768623594:0;la
+: 1768623597:0;lsd
+: 1768623630:0;cat ~/.zshrc
+: 1768623686:0;nano dotfiles/install_zsh_setup.py
+: 1768623727:0;ll
+: 1768623731:0;ll dotfiles
+: 1768623757:0;nano ~/.zshrc
+: 1768623777:0;reload
+: 1768623785:0;ll dotfiles
+: 1768623806:0;nano dotfiles/install_zsh_setup.py
+: 1768623846:0;l
+: 1768623856:0;python3 sync_zsh_config.py export\
+
+: 1768623886:0;rm -rf dotfiles/*.bak
+: 1768623894:0;rm -rf dotfiles/config.json
+: 1768623899:0;ll dotfiles
+: 1768623906:0;python3 sync_zsh_config.py export\
+
