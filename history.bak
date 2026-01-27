@@ -341,3 +341,37 @@ alias lsd='find . -maxdepth 1 -type d -exec /bin/ls -lhd {} \;'
 : 1769482909:0;l
 : 1769482915:0;python3 sync_zsh_config.py export\
 
+: 1769482929:0;gst
+: 1769482939:0;cat config.json
+: 1769482966:0;gci -am"Update configuration to fix ll issue"
+: 1769482970:0;gps
+: 1769482984:0;git remote -v
+: 1769483005:0;git remote 
+: 1769483011:0;git remote -h
+: 1769483023:0;git remote remove
+: 1769483061:0;git remote add origin gitssh:/DevOps/dotfiles.git
+: 1769483069:0;git remote -v
+: 1769483077:0;git remote remove origin
+: 1769483080:0;git remote add origin gitssh:/DevOps/dotfiles.git
+: 1769483084:0;gps
+: 1769483093:0;gps -u origin main
+: 1769483168:0;sudo reboot now
+: 1769483258:0;cd .zsh_config_backup
+: 1769483284:0;gbr --set-upstream-to=origin/main
+: 1769483290:0;gps
+: 1769483296:0;gps -u origin main
+: 1769483309:0;gst
+: 1769483315:0;ssh cerebro 
+: 1769483351:0;ssh cerebro
+: 1769483505:0;history | grep kill
+: 1769483545:0;ssh cerebro 
+: 1769483561:0;ssh cerebro
+: 1769483685:0;cd .zsh_config_backup
+: 1769483688:0;ll
+: 1769483706:0;ssh cerebro
+: 1769484032:0;cat ~/.zshrc
+: 1769484186:0;git st
+: 1769484204:0;cat ~/.zshrc
+: 1769484232:0;nano sync_zsh_config.py
+: 1769484307:0;python3 sync_zsh_config.py
+: 1769484323:0;python3 sync_zsh_config.py export
