@@ -1,15 +1,15 @@
 {
-  "exported_at": "2026-01-17T04:25:06.069381",
+  "exported_at": "2026-01-26T22:01:55.637449",
   "files": {
     "zshrc": "zshrc.bak",
     "p10k": "p10k.bak",
     "history": "history.bak"
   },
   "custom_plugins": [
-    "example",
-    "zsh-syntax-highlighting",
     "zsh-autosuggestions",
-    "zsh-completions"
+    "zsh-completions",
+    "zsh-syntax-highlighting",
+    "example"
   ],
   "custom_themes": [
     "powerlevel10k"

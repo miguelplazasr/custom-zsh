@@ -27,6 +27,8 @@ plugins=(
 # Cargar Oh My Zsh
 source $ZSH/oh-my-zsh.sh
 
+unalias ls 2>/dev/null
+
 # ===== CONFIGURACIONES PERSONALIZADAS =====
 
 # Historial
@@ -38,6 +40,17 @@ setopt HIST_IGNORE_SPACE
 
 # Auto-completado
 autoload -U compinit && compinit
+
+# Variables de entorno personalizadas
+export EDITOR='nano'
+export VISUAL='nano'
+
+# Configuración de colores para ls
+export CLICOLOR=1
+export LSCOLORS=GxFxCxDxBxegedabagaced
+#export LS_COLORS='no=00:fi=00:di=01;34:ln=01;36:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:ex=01;32:*.bak=01;33:*.backup=01;33:*.tar=01;31:*.tgz=01;31:*.zip=01;31:*.gz=01;31:*.bz2=01;31:*.jpg=01;35:*.jpeg=01;35:*.gif=01;35:*.png=01;35:*.mp3=01;35:*.mp4=01;35:'
+export LS_COLORS='di=01;34:ln=01;36:ex=01;32:*.tar=01;31:*.zip=01;31:*.jpg=01;35:*.png=01;35:*.bak=01;33:'
+
 
 # Aliases personalizados
 alias ls='ls --color=auto'
@@ -61,14 +74,6 @@ alias update='sudo apt update && sudo apt upgrade -y'
 alias zshconfig='nano ~/.zshrc'
 alias reload='source ~/.zshrc'
 
-# Variables de entorno personalizadas
-export EDITOR='nano'
-export VISUAL='nano'
-
-# Configuración de colores para ls
-export CLICOLOR=1
-export LSCOLORS=GxFxCxDxBxegedabagaced
-export LS_COLORS='no=00:fi=00:di=01;34:ln=01;36:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:ex=01;32:*.bak=01;33:*.backup=01;33:*.tar=01;31:*.tgz=01;31:*.zip=01;31:*.gz=01;31:*.bz2=01;31:*.jpg=01;35:*.jpeg=01;35:*.gif=01;35:*.png=01;35:*.mp3=01;35:*.mp4=01;35:'
 
 # Path personalizado (añade tus rutas aquí)
 # export PATH="$HOME/bin:$PATH"
@@ -104,3 +109,5 @@ extract() {
 
 # Cargar Powerlevel10k si existe
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+#unalias ls 2>/dev/null

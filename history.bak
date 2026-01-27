@@ -1,6 +1,5 @@
 : 1768610831:0;
 : 1768610975:0;cd Documents
-: 1768611216:0;cd ~
 : 1768611238:0;cat .p10k.zsh
 : 1768620630:0;mkdir -p ~/dotfiles
 : 1768620634:0;cd dotfiles
@@ -11,9 +10,6 @@
 : 1768621025:0;cp ~/.zsh_config_backup/config.json .
 : 1768621027:0;cat config.json
 : 1768621210:0;cp sync_zsh_config.py ~
-: 1768621213:0;cd ..
-: 1768621227:0;python3 sync_zsh_config.py export\
-
 : 1768621247:0;ll .zsh_config_backup
 : 1768621260:0;cd .zsh_config_backup
 : 1768621400:0;ls -la ~ | grep -E "\.zsh|\.p10k"\
@@ -36,76 +32,312 @@
 
 : 1768622284:0;ll ~/dotfiles
 : 1768622322:0;ls -la ~/dotfiles
-: 1768622371:0;reload
-: 1768622406:0;nano ~/.zshrc
 : 1768622440:0;cd ~/dotfiles
 : 1768622449:0;ls -la
-: 1768622468:0;l
-: 1768622473:0;la
-: 1768622489:0;ll
-: 1768622498:0;ls
 : 1768622511:0;l dotfiles
 : 1768622516:0;ls dotfiles
-: 1768622536:0;exit
-: 1768622547:0;ll
 : 1768622617:0;rm ~/.zshrc
 : 1768622647:0;cp ~/dotfiles/zshrc.bak ~/.zshrc
 : 1768622660:0;source ~/.zsh
-: 1768622664:0;source ~/.zshrc
-: 1768622668:0;ll
-: 1768622670:0;ls
-: 1768622672:0;ll
-: 1768622688:0;reload
-: 1768622692:0;ll
-: 1768622751:0;type ll
 : 1768622801:0;nano
-: 1768622805:0;ls
 : 1768622810:0;type ls
-: 1768622816:0;la
 : 1768622822:0;type la
 : 1768622827:0;type ll
-: 1768622830:0;ll
-: 1768623010:0;nano ~/.zshrc
-: 1768623071:0;reload
-: 1768623076:0;ll
-: 1768623079:0;la
-: 1768623082:0;ll
-: 1768623091:0;la
-: 1768623093:0;l
-: 1768623169:0;nano ~/.zshrc
-: 1768623213:0;reload
-: 1768623218:0;ll
-: 1768623221:0;la
-: 1768623235:0;l
-: 1768623253:0;ll
-: 1768623261:0;la
-: 1768623298:0;nano ~/.zshrc
-: 1768623340:0;reload
-: 1768623345:0;ll
-: 1768623347:0;la
-: 1768623349:0;ll
-: 1768623350:0;l
-: 1768623353:0;ll
-: 1768623354:0;la
-: 1768623363:0;nano ~/.zshrc
-: 1768623586:0;reload
-: 1768623591:0;l
-: 1768623592:0;ll
-: 1768623594:0;la
 : 1768623597:0;lsd
 : 1768623630:0;cat ~/.zshrc
-: 1768623686:0;nano dotfiles/install_zsh_setup.py
-: 1768623727:0;ll
-: 1768623731:0;ll dotfiles
 : 1768623757:0;nano ~/.zshrc
-: 1768623777:0;reload
-: 1768623785:0;ll dotfiles
 : 1768623806:0;nano dotfiles/install_zsh_setup.py
-: 1768623846:0;l
-: 1768623856:0;python3 sync_zsh_config.py export\
-
 : 1768623886:0;rm -rf dotfiles/*.bak
 : 1768623894:0;rm -rf dotfiles/config.json
 : 1768623899:0;ll dotfiles
 : 1768623906:0;python3 sync_zsh_config.py export\
+
+: 1768960764:0;source ~/.zshrc
+: 1768960769:0;reload
+: 1768961465:0;ll /mnt
+: 1768964498:0;ssh hermes@10.0.10.13
+: 1768964661:0;curl -v http://10.0.10.13:4000\
+
+: 1769051195:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk_bkp.pub hermes@10.0.10.11
+: 1769051234:0;ssh pericles@10.0.10.11
+: 1769051292:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk_bkp.pub pericles@10.0.10.11
+: 1769051304:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk.pub pericles@10.0.10.11
+: 1769051469:0;ping pericles
+: 1769051475:0;ping 10.0.10.11
+: 1769058070:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk_bkp.pub hermes@10.0.10.13
+: 1769058085:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk.pub hermes@10.0.10.13
+: 1769315240:0;ssh athenea
+: 1769315266:0;ssh helios
+: 1769322385:0;ll Workspace
+: 1769322426:0;l Workspace/1.Projects
+: 1769322909:0;mkdir /themis
+: 1769323208:0;[200~groupadd -g 3690 nfsdata || true~
+: 1769323213:0;groupadd -g 3690 nfsdata || true
+: 1769323220:0;sudo groupadd -g 3690 nfsdata || true
+: 1769323246:0;sudo useradd  -u 3690 -g 3690 -M -s /sbin/nologin nfsdata || true
+: 1769323274:0;usermod -aG nfsdata miguelplazas
+: 1769323281:0;sudo usermod -aG nfsdata miguelplazas
+: 1769323406:0;sudo mkdir -p /themis
+: 1769323457:0;mount -t nfs4 10.0.10.18:/mnt/OlympusStore/themis /themis
+: 1769323464:0;sudo mount -t nfs4 10.0.10.18:/mnt/OlympusStore/themis /themis
+: 1769323475:0;sudo mount -t 10.0.10.18:/mnt/OlympusStore/themis /themis
+: 1769323657:0;sudo apt update
+: 1769323680:0;sudo apt install -y nfs-common
+: 1769323721:0;sudo mount -t nfs 10.0.10.18:/mnt/OlympusStore/themis /themis
+: 1769323729:0;ll /themis
+: 1769323759:0;cd /themis
+: 1769323890:0;ln -s /themis /home/miguelplazas/themis
+: 1769327725:0;cd resources/cli/gemini/skills
+: 1769378130:0;../..
+: 1769378593:0;cd ai-workspace
+: 1769378600:0;l sandbox
+: 1769378718:0;mv ~/Downloads/ai-framework/.gitignore .
+: 1769378729:0;mv ~/Downloads/ai-framework/README.md .
+: 1769378756:0;mv ~/Downloads/ai-framework/sandbox/README.md ./sandbox
+: 1769378807:0;mv ~/Downloads/ai-framework/projects/_project-skeleton ./projects
+: 1769378819:0;mv ~/Downloads/ai-framework/projects/README.md ./projects
+: 1769378923:0;l resources
+: 1769378981:0;rm -rf ~/Downloads/ai-framework/sandbox ~/Downloads/ai-framework/projects
+: 1769379030:0;ls resources
+: 1769379061:0;mv resources/cli ./
+: 1769379081:0;mv cli resources
+: 1769379133:0;mv ~/Downloads/ai-framework/cli/gemini/README.md ./resources/cli/gemini
+: 1769379275:0;cd resources/cli
+: 1769379279:0;cd gemini
+: 1769379301:0;mv ~/Downloads/ai-framework/cli/gemini/README.md .
+: 1769379348:0;touch README.md
+: 1769379383:0;mv ~/Downloads/ai-framework/cli/README.md .
+: 1769379599:0;rm -rf ~/Downloads/ai-framework/cli
+: 1769379688:0;ls agents-library
+: 1769379698:0;ls agents-library/product-architect
+: 1769379848:0;mv ~/Downloads/ai-framework/framework/agents-library/_template ./agents-library/
+: 1769379878:0;mv ~/Downloads/ai-framework/framework/agents-library/product-architect/CONTRACT.md ./agents-library/product-architect/
+: 1769379949:0;cd agents-library/product-architect
+: 1769379958:0;touch CONTRACT.md
+: 1769380030:0;cd ~/themis
+: 1769396103:0;cat ~/.ssh/config
+: 1769396168:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk.pub root@10.0.10.18
+: 1769396181:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk_bkp.pub root@10.0.10.18
+: 1769396194:0;nano ~/.ssh/config
+: 1769396216:0;ssh root@10.0.10.18
+: 1769396409:0;id
+: 1769396454:0;touch /themis/__test
+: 1769396464:0;ls -ln /themis/__test
+: 1769396812:0;cd ~
+: 1769396823:0;cd /
+: 1769396826:0;ls
+: 1769396838:0;cat /etc/fstab
+: 1769397010:0;ssh olympus
+: 1769397029:0;cd themis
+: 1769397060:0;mv workspace/aiprojects/poc-mcp-viajes ai-workspace/projects
+: 1769397065:0;cd ai-workspace/projects
+: 1769397066:0;l
+: 1769400214:0;cd resources/scripts
+: 1769400232:0;..
+: 1769400242:0;chmod +x resources/scripts/init-project.sh
+: 1769400352:0;chmod +x ./resources/scripts/init-project.sh
+: 1769400396:0;pwd
+: 1769400411:0;ls resources/scripts
+: 1769400419:0;ls resources/scripts/init-project.sh
+: 1769400427:0;ll resources/scripts/init-project.sh
+: 1769400483:0;sed -i 's/\r$//' resources/scripts/init-project.sh\
+
+: 1769400488:0;./resources/scripts/init-project.sh
+: 1769400501:0;bash ./resources/scripts/init-project.sh
+: 1769400529:0;nano ./resources/scripts/init-project.sh
+: 1769400566:0;./resources/scripts/init-project.sh test-project
+: 1769400604:0;cd projects/test-project
+: 1769400619:0;cat README.md
+: 1769400630:0;cat AGENTS.md
+: 1769400654:0;cd poc-mcp-viajes
+: 1769400672:0;gemini
+: 1769400681:0;ssh cerebro
+: 1769402047:0;cd resources
+: 1769402053:0;cd playbooks
+: 1769404492:0;ssh pericles
+: 1769405557:0;cd ..
+: 1769405562:0;cd projects/poc-mcp-viajes
+: 1769405571:0;python3 -m venv venv
+: 1769405662:0;source venv/bin/activate
+: 1769405847:0;deactivate
+: 1769405853:0;curl -LsSf https://astral.sh/uv/install.sh | sh
+: 1769405878:0;uv init --bare
+: 1769405898:0;uv add mcp httpx ollama python-dotenv
+: 1769406035:0;la
+: 1769406051:0;cp .env.example .env
+: 1769406053:0;ll
+: 1769406237:0;uv run python src/server.py
+: 1769406621:0;curl -v http://10.0.10.11:11434/api/tags\
+
+: 1769406832:0;nano .env
+: 1769406851:0;uv run python src/client.py
+: 1769409728:0;uv sync
+: 1769409796:0;uv run python src/langgraph_client.py
+: 1769412019:0;exit
+: 1769460799:0;ssh cerebro
+: 1769462022:0;cat ~/.ssh/config
+: 1769462945:0;cd ~/.ssh
+: 1769462946:0;ll
+: 1769463008:0;ssh-copy-id -i ~/.ssh/id_ed25519_sk_bkp.pub hermes@10.20.0.242
+: 1769463098:0;ssh-copy-id -i ~/.ssh/id_rsa_devops hermes@10.20.0.242
+: 1769463151:0;scp -P 22 ~/.ssh/id_rsa_devops hermes@10.20.0.242:/home/hermes/.ssh/id_rsa_devops\
+id_rsa_devops
+: 1769463165:0;scp -P 22 ~/.ssh/id_rsa_devops hermes@10.20.0.242:/home/hermes/.ssh/id_rsa_devops
+: 1769463248:0;cd ~
+: 1769463428:0;nano ~/.ssh/config
+: 1769463526:0;ssh gitssh
+: 1769463731:0;eval $(ssh-agent)
+: 1769463752:0;ssh-add -k .ssh/id_rsa_devops
+: 1769463765:0;ssh gitssh
+: 1769463883:0;uv run python src/langgraph_client.py
+: 1769463911:0;cd themis/ai-workspace/projects/poc-mcp-viajes
+: 1769463916:0;uv run python src/langgraph_client.py
+: 1769465212:0;cd ~/Documents/3_Resources/Obsidian/SecondBrain
+: 1769465220:0;git remote -v
+: 1769465247:0;ssh gitssh
+: 1769465253:0;git st
+: 1769465324:0;cloudflared --version
+: 1769465530:0;git st
+: 1769465538:0;git push -u origin main
+: 1769465558:0;gpl
+: 1769465579:0;git push -u origin main
+: 1769465585:0;git pull 
+: 1769465598:0;git pull origin main
+: 1769465624:0;git config pull.rebase false
+: 1769465626:0;git pull origin main
+: 1769465635:0;git config pull.rebase true
+: 1769465638:0;git pull origin main
+: 1769465643:0;git st
+: 1769465649:0;git reset --hard
+: 1769465658:0;git pull origin main --force
+: 1769465664:0;git st
+: 1769465669:0;git reset 
+: 1769465675:0;git reset --hard
+: 1769465683:0;git rebase abort
+: 1769465694:0;git rebase --abort
+: 1769465709:0;git reset --hard
+: 1769465721:0;git rebase --abort
+: 1769465726:0;git pull 
+: 1769465733:0;git pull origin main
+: 1769465738:0;git st
+: 1769465756:0;rm cloudflared-linux-amd64.deb
+: 1769465761:0;git st
+: 1769465780:0;git rm .trash/Untitled 10.md
+: 1769465795:0;git st
+: 1769465808:0;rm .trash/Untitled\ 10.md
+: 1769465810:0;git st
+: 1769465817:0;git rebase --continue
+: 1769465825:0;git st
+: 1769465845:0;git rm .obsidian/vault-stats.json
+: 1769465853:0;git rm .obsidian/workspace.json
+: 1769465856:0;git st
+: 1769465864:0;git rebase --continue
+: 1769465873:0;git st
+: 1769465924:0;git reset --merge
+: 1769465930:0;git rebase --abort
+: 1769465937:0;git st
+: 1769465943:0;git remote -v
+: 1769465998:0;gbr --set-upstream-to=origin/main
+: 1769466010:0;gst
+: 1769466053:0;gps
+: 1769466065:0;gps --force
+: 1769466320:0;history
+: 1769466894:0;cd /themis/ai-workspace/projects/poc-mcp-viajes
+: 1769466901:0;uv run python src/langgraph_client.py
+: 1769473566:0;ll
+: 1769473609:0;l
+: 1769473659:0;ssh cerebro
+: 1769473790:0;nano ~/.zshrc
+: 1769473865:0;reload
+: 1769473868:0;l
+: 1769473897:0;nano ~/.zshrc
+: 1769473951:0;reload
+: 1769473953:0;l
+: 1769473968:0;ll
+: 1769474034:0;nano ~/.zshrc
+: 1769474058:0;ls -la
+: 1769474074:0;nano ~/.zshrc
+: 1769474219:0;reload
+: 1769474223:0;unalias ls ll la l 2>/dev/null\
+
+: 1769474244:0;alias ll='/bin/ls --color=auto -lah'\
+alias la='/bin/ls --color=auto -A'\
+alias l='/bin/ls --color=auto -CF'\
+alias lsd='find . -maxdepth 1 -type d -exec /bin/ls -lhd {} \;'
+: 1769474249:0;ll
+: 1769474328:0;[200~pkill -9 zsh
+: 1769474333:0;pkill -9 zsh\
+
+: 1769474348:0;nano ~/.zshrc
+: 1769474433:0;reload
+: 1769474446:0;ll
+: 1769474460:0;pkill -9 zsh\
+
+: 1769474467:0;ls
+: 1769474476:0;pkill -9 zsh\
+
+: 1769474539:0;grep -r "alias.*ls" ~/.oh-my-zsh/custom/
+: 1769474662:0;alias | grep ls\
+
+: 1769474694:0;zsh -f
+: 1769474797:0;echo "unalias ls 2>/dev/null" >> ~/.zshrc\
+
+: 1769474802:0;reload
+: 1769474807:0;ls
+: 1769474809:0;ll
+: 1769474831:0;ls
+: 1769474832:0;ll
+: 1769474840:0;la
+: 1769474841:0;ll
+: 1769474842:0;ls
+: 1769474844:0;ll
+: 1769474844:0;l
+: 1769474846:0;la
+: 1769474848:0;ll
+: 1769474897:0;nano ~/.zshrc
+: 1769475056:0;reload
+: 1769475059:0;ls
+: 1769475060:0;l
+: 1769475061:0;ll
+: 1769475076:0;la
+: 1769475077:0;ls
+: 1769475088:0;nano ~/.zshrc
+: 1769475264:0;reload
+: 1769475266:0;ls
+: 1769475268:0;ll
+: 1769475269:0;la
+: 1769475287:0;nano ~/.zshrc
+: 1769475307:0;reload
+: 1769475309:0;ls
+: 1769475324:0;nano ~/.zshrc
+: 1769475375:0;ll
+: 1769475398:0;nano ~/.zshrc
+: 1769475423:0;reload
+: 1769475425:0;ls
+: 1769475426:0;ll
+: 1769475498:0;nano ~/.zshrc
+: 1769475568:0;reload
+: 1769475571:0;ls
+: 1769475572:0;ll
+: 1769475576:0;l
+: 1769475579:0;nano ~/.zshrc
+: 1769475593:0;reload
+: 1769475597:0;ls
+: 1769475599:0;la
+: 1769475602:0;ll
+: 1769475604:0;la
+: 1769475606:0;ll
+: 1769475607:0;ls
+: 1769475608:0;la
+: 1769475612:0;ls
+: 1769475613:0;ll
+: 1769475613:0;l
+: 1769482806:0;ll
+: 1769482807:0;l
+: 1769482870:0;la
+: 1769482883:0;python3 sync_zsh_config.py export\
+
+: 1769482908:0;cd .zsh_config_backup
+: 1769482909:0;l
+: 1769482915:0;python3 sync_zsh_config.py export\
 
